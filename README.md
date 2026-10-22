@@ -7,6 +7,22 @@ https://raw.githubusercontent.com/kvein10086/MyClashRule/main/MyClashRule.ini
 
 ## 广告规则更新日志
 
+### 2026-10-23 03:41:38
+
+```diff
++ DOMAIN-SUFFIX,ad-cmp.hismarttv.com
++ DOMAIN-SUFFIX,ad-download.hismarttv.com
++ DOMAIN-SUFFIX,boost-cmp.hismarttv.com
++ DOMAIN-SUFFIX,g.cn.miaozhen.com
++ DOMAIN-SUFFIX,imp-cmp.hismarttv.com
++ DOMAIN-SUFFIX,loading-cmp.hismarttv.com
++ DOMAIN-SUFFIX,msg-cmp.hismarttv.com
++ DOMAIN-SUFFIX,paster-cmp.hismarttv.com
++ DOMAIN-SUFFIX,recmd-cmp.hismarttv.com
++ DOMAIN-SUFFIX,resource-cmp.hismarttv.com
++ DOMAIN-SUFFIX,v2.reachmax.cn
+```
+
 ### 2026-09-22 04:13:41
 
 ```diff
