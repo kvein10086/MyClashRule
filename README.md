@@ -7,6 +7,40 @@ https://raw.githubusercontent.com/kvein10086/MyClashRule/main/MyClashRule.ini
 
 ## 广告规则更新日志
 
+### 2026-11-15 04:18:22
+
+```diff
+- DOMAIN-SUFFIX,ads-api.tiktok.com
++ DOMAIN-SUFFIX,ads-img-bak.xhscdn.com
+- DOMAIN-SUFFIX,ads-jp.tiktok.com
+- DOMAIN-SUFFIX,ads-sg.tiktok.com
++ DOMAIN-SUFFIX,ads-vp5.xhscdn.com
+- DOMAIN-SUFFIX,ads.tiktok.com
+- DOMAIN-SUFFIX,adspecs.yahoo.com
+- DOMAIN-SUFFIX,adstudio.spotify.com
+- DOMAIN-SUFFIX,adtech.yahooinc.com
+- DOMAIN-SUFFIX,advertising-api-eu.amazon.com
+- DOMAIN-SUFFIX,advertising-api-fe.amazon.com
+- DOMAIN-SUFFIX,advertising-api.amazon.com
+- DOMAIN-SUFFIX,advertising.apple.com
+- DOMAIN-SUFFIX,advertising.yahoo.com
+- DOMAIN-SUFFIX,advertising.yandex.ru
++ DOMAIN-SUFFIX,apmplus.volces.com
+- DOMAIN-SUFFIX,bingads.microsoft.com
++ DOMAIN-SUFFIX,client-upload.cn-shanghai.log.aliyuncs.com
+- DOMAIN-SUFFIX,csjplatform.com
++ DOMAIN-SUFFIX,du-app.cn-hangzhou.log.aliyuncs.com
++ DOMAIN-SUFFIX,errnewlog.umeng.com
++ DOMAIN-SUFFIX,fp-it.fengkongcloud.com
++ DOMAIN-SUFFIX,lf-event-manager.oceanengine.com
++ DOMAIN-SUFFIX,log-auth.zztfly.com
++ DOMAIN-SUFFIX,shihuo-new.log.shihuocdn.cn
++ DOMAIN-SUFFIX,shihuo.log.shihuocdn.cn
+- DOMAIN-SUFFIX,union.baidu.cn
+- DOMAIN-SUFFIX,union.baidu.com
++ DOMAIN-SUFFIX,upc.zztfly.com
+```
+
 ### 2026-10-23 03:41:38
 
 ```diff
