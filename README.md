@@ -7,6 +7,25 @@ https://raw.githubusercontent.com/kvein10086/MyClashRule/main/MyClashRule.ini
 
 ## 广告规则更新日志
 
+### 2026-11-17 07:56:27
+
+```diff
++ DOMAIN-SUFFIX,adx.anythinktech.com
++ DOMAIN-SUFFIX,alogsus.umeng.com
++ DOMAIN-SUFFIX,android.bugly.qq.com
++ DOMAIN-SUFFIX,bid.shanghailingye.cn
++ DOMAIN-SUFFIX,cn-api-sec.anythinktech.com
++ DOMAIN-SUFFIX,cn-da.anythinktech.com
++ DOMAIN-SUFFIX,cn-tk.anythinktech.com
++ DOMAIN-SUFFIX,da.statisticslinks.com
++ DOMAIN-SUFFIX,errlog.umeng.com
++ DOMAIN-SUFFIX,errlogos.umeng.com
++ DOMAIN-SUFFIX,errnewlogos.umeng.com
++ DOMAIN-SUFFIX,ssapi.anythinktech.com
++ DOMAIN-SUFFIX,tk.statisticslinks.com
++ DOMAIN-SUFFIX,tobapplog.ctobsnssdk.com
+```
+
 ### 2026-11-15 04:18:22
 
 ```diff
