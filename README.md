@@ -7,6 +7,12 @@ https://raw.githubusercontent.com/kvein10086/MyClashRule/main/MyClashRule.ini
 
 ## 广告规则更新日志
 
+### 2026-12-02 21:27:44
+
+```diff
+- DOMAIN-SUFFIX,p3-tt.byteimg.com
+```
+
 ### 2026-11-17 07:56:27
 
 ```diff
