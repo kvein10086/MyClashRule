@@ -7,6 +7,27 @@ https://raw.githubusercontent.com/kvein10086/MyClashRule/main/MyClashRule.ini
 
 ## 广告规则更新日志
 
+### 2026-12-27 03:52:53
+
+```diff
++ DOMAIN-SUFFIX,ad.nbxskeji.com
++ DOMAIN-SUFFIX,c.gdt.qq.com
++ DOMAIN-SUFFIX,c3.gdt.qq.com
++ DOMAIN-SUFFIX,report.shunchangzhixing.com
++ DOMAIN-SUFFIX,sdk-adx.shanghailingye.cn
++ DOMAIN-SUFFIX,sdkg.fancyapi.com
++ DOMAIN-SUFFIX,sf6-fe-tos.pglstatp-toutiao.com
++ DOMAIN-SUFFIX,static.fancyapi.com
++ DOMAIN-SUFFIX,tm.sigmob.cn
++ DOMAIN-SUFFIX,tstatic.66mobi.com
++ DOMAIN-SUFFIX,ulog-sdk.ksapisrv.com
++ DOMAIN-SUFFIX,union.eff.qq.com
++ DOMAIN-SUFFIX,v.gdt.qq.com
++ DOMAIN-SUFFIX,v3mi.gdt.qq.com
++ DOMAIN-SUFFIX,+.fancyapi.com
++ DOMAIN-SUFFIX,+.pglstatp-toutiao.com
+```
+
 ### 2026-12-02 21:27:44
 
 ```diff
