@@ -7,6 +7,37 @@ https://raw.githubusercontent.com/kvein10086/MyClashRule/main/MyClashRule.ini
 
 ## 广告规则更新日志
 
+### 2026-12-29 08:23:10
+
+```diff
+- DOMAIN-SUFFIX,ads.google.cn
+- DOMAIN-SUFFIX,adsense.google.cn
++ DOMAIN-SUFFIX,analytics.map.qq.com
++ DOMAIN-SUFFIX,analytics.us.tiktok.com
++ DOMAIN-SUFFIX,bdlog.tanx.com
+- DOMAIN-SUFFIX,biz.weibo.com
++ DOMAIN-SUFFIX,bootrealtime.uve.weibo.com
++ DOMAIN-SUFFIX,brandvideo.biz.weibo.com
++ DOMAIN-SUFFIX,cheka.biz.weibo.com
++ DOMAIN-SUFFIX,ex.m.jd.com
+- DOMAIN-SUFFIX,gemini.yahoo.com
++ DOMAIN-SUFFIX,im-x.jd.com
++ DOMAIN-SUFFIX,kadmimage.biz.weibo.com
++ DOMAIN-SUFFIX,preload-click.uve.weibo.com
++ DOMAIN-SUFFIX,preload-impression.uve.weibo.com
++ DOMAIN-SUFFIX,sdkaction.biz.weibo.com
++ DOMAIN-SUFFIX,sdkclick.biz.weibo.com
++ DOMAIN-SUFFIX,sdkclick.uve.weibo.com
++ DOMAIN-SUFFIX,sdkmonitor.biz.weibo.com
++ DOMAIN-SUFFIX,seeds-sina.xycdn.com
++ DOMAIN-SUFFIX,sh.jd.com
++ DOMAIN-SUFFIX,sugar.zhihu.com
++ DOMAIN-SUFFIX,toblog.volceapplog.com
++ DOMAIN-SUFFIX,vs.biz.weibo.com
++ DOMAIN-SUFFIX,wbapp.mobile.sina.cn
++ DOMAIN-SUFFIX,wbapp.uve.weibo.com
+```
+
 ### 2026-12-27 03:52:53
 
 ```diff
