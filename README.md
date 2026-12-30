@@ -7,6 +7,26 @@ https://raw.githubusercontent.com/kvein10086/MyClashRule/main/MyClashRule.ini
 
 ## 广告规则更新日志
 
+### 2026-12-31 07:56:35
+
+```diff
++ DOMAIN-SUFFIX,bjuser.jpush.cn
++ DOMAIN-SUFFIX,ce3e75d5-ipv6.jpush.cn
++ DOMAIN-SUFFIX,ce3e75d5.jpush.cn
++ DOMAIN-SUFFIX,config.jpush.cn
++ DOMAIN-SUFFIX,im64.jpush.cn
+- DOMAIN-SUFFIX,jiguang.cn
+- DOMAIN-SUFFIX,jpush.cn
++ DOMAIN-SUFFIX,s.jpush.cn
++ DOMAIN-SUFFIX,sis-ipv6.jpush.cn
++ DOMAIN-SUFFIX,ssp-sdk-api.jiguang.cn
++ DOMAIN-SUFFIX,ssp-sdk-status.jiguang.cn
++ DOMAIN-SUFFIX,stats-ipv6.jpush.cn
++ DOMAIN-SUFFIX,stats.jpush.cn
++ DOMAIN-SUFFIX,tsis.jpush.cn
++ DOMAIN-SUFFIX,user.jpush.cn
+```
+
 ### 2026-12-29 08:23:10
 
 ```diff
